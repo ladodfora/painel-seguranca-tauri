@@ -1,0 +1,13 @@
+# Dependências e builds
+/target
+/node_modules
+/dist
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de configuração local
+.env
+.env.local
